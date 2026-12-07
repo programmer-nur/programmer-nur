@@ -1,6 +1,6 @@
 # Hi there! I'm Nur 👋
 
-I'm a **Full-Stack Software Developer** passionate about building scalable web applications, mobile applications, intuitive user experiences, and reliable backend systems.
+I'm a **Software Engineer** passionate about building scalable web applications, mobile applications, intuitive user experiences, and reliable backend systems.
 
 I enjoy turning complex business requirements into clean, maintainable, production-ready software across **Web, Mobile, Backend, and Cloud**.
 
@@ -8,7 +8,7 @@ I enjoy turning complex business requirements into clean, maintainable, producti
 
 ## 🚀 About Me
 
-* 💻 Full-Stack Software Developer focused on **TypeScript, React, Next.js, Node.js, and PostgreSQL**
+* 💻 Software Engineer focused on **TypeScript, React, Next.js, Node.js, and PostgreSQL**
 * 📱 Building cross-platform **mobile applications with React Native & Expo**
 * 🌐 Building modern and scalable **web applications and SaaS platforms**
 * 🏥 Working on healthcare technology, including **EMR and therapy management systems**
@@ -173,7 +173,7 @@ A developer-friendly admin dashboard template built for creating scalable and hi
 
 Next.js · TypeScript · Tailwind CSS · shadcn/ui · Redux · Recharts · ApexCharts · Swiper · Sun Editor · Calendar
 
-**Role:** Full-Stack Software Developer
+**Role:** Software Engineer
 
 ### 📧 Multimail
 
